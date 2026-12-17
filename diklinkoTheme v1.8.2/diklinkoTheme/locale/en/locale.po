@@ -1,0 +1,587 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Diklinko Journal Theme 1.6.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.themes.diklinko.name"
+msgstr "Diklinko Journal Theme"
+
+msgid "plugins.themes.diklinko.description"
+msgstr "Child theme of the Default Theme: modern 3-column article page, menu parents without links, on-page SEO and performance helpers."
+
+msgid "plugins.themes.diklinko.option.editors"
+msgstr "Academic Editors on the article page"
+
+msgid "plugins.themes.diklinko.option.editors.description"
+msgstr "Editors are read from the submission's workflow stage assignments."
+
+msgid "plugins.themes.diklinko.option.editors.both"
+msgstr "Section Editors and Journal Editors"
+
+msgid "plugins.themes.diklinko.option.editors.section"
+msgstr "Section Editors only"
+
+msgid "plugins.themes.diklinko.option.editors.hide"
+msgstr "Hide the panel"
+
+msgid "plugins.themes.diklinko.option.fa"
+msgstr "Font Awesome"
+
+msgid "plugins.themes.diklinko.option.fa.description"
+msgstr "Removing it speeds up loading, but icons from the parent theme (search, sort, etc.) will disappear."
+
+msgid "plugins.themes.diklinko.option.fa.keep"
+msgstr "Keep Font Awesome"
+
+msgid "plugins.themes.diklinko.option.fa.remove"
+msgstr "Remove Font Awesome"
+
+msgid "plugins.themes.diklinko.option.ga"
+msgstr "Google Analytics 4 Measurement ID"
+
+msgid "plugins.themes.diklinko.option.ga.description"
+msgstr "Format G-XXXXXXXXXX. Loaded after the first interaction. Disable the Google Analytics plugin to avoid double counting."
+
+msgid "plugins.themes.diklinko.toc"
+msgstr "Contents"
+
+msgid "plugins.themes.diklinko.details"
+msgstr "Article details"
+
+msgid "plugins.themes.diklinko.breadcrumb"
+msgstr "Breadcrumb"
+
+msgid "plugins.themes.diklinko.home"
+msgstr "Home"
+
+msgid "plugins.themes.diklinko.archives"
+msgstr "Archives"
+
+msgid "plugins.themes.diklinko.abstract"
+msgstr "Abstract"
+
+msgid "plugins.themes.diklinko.keywords"
+msgstr "Keywords"
+
+msgid "plugins.themes.diklinko.fulltext"
+msgstr "Full Text"
+
+msgid "plugins.themes.diklinko.references"
+msgstr "References"
+
+msgid "plugins.themes.diklinko.cite"
+msgstr "How to Cite"
+
+msgid "plugins.themes.diklinko.license"
+msgstr "License"
+
+msgid "plugins.themes.diklinko.share"
+msgstr "Share"
+
+msgid "plugins.themes.diklinko.copied"
+msgstr "Link copied"
+
+msgid "plugins.themes.diklinko.openAccess"
+msgstr "Open Access"
+
+msgid "plugins.themes.diklinko.pages"
+msgstr "Pages"
+
+msgid "plugins.themes.diklinko.showMore"
+msgstr "Show more"
+
+msgid "plugins.themes.diklinko.showLess"
+msgstr "Show less"
+
+msgid "plugins.themes.diklinko.corresponding"
+msgstr "Corresponding author"
+
+msgid "plugins.themes.diklinko.email"
+msgstr "Email"
+
+msgid "plugins.themes.diklinko.close"
+msgstr "Close"
+
+msgid "plugins.themes.diklinko.editors"
+msgstr "Academic Editors"
+
+msgid "plugins.themes.diklinko.history"
+msgstr "Publication History"
+
+msgid "plugins.themes.diklinko.received"
+msgstr "Received"
+
+msgid "plugins.themes.diklinko.revised"
+msgstr "Revised"
+
+msgid "plugins.themes.diklinko.accepted"
+msgstr "Accepted"
+
+msgid "plugins.themes.diklinko.published"
+msgstr "Published"
+
+msgid "plugins.themes.diklinko.figures"
+msgstr "Article Figures"
+
+msgid "plugins.themes.diklinko.figure"
+msgstr "Figure"
+
+msgid "plugins.themes.diklinko.related"
+msgstr "Related Articles"
+
+msgid "plugins.themes.diklinko.website"
+msgstr "Website"
+
+msgid "plugins.themes.diklinko.copy"
+msgstr "Copy"
+
+msgid "plugins.themes.diklinko.copiedCite"
+msgstr "Copied"
+
+msgid "plugins.themes.diklinko.citeStyle"
+msgstr "Citation style"
+
+msgid "plugins.themes.diklinko.citeDefault"
+msgstr "Default format"
+
+msgid "plugins.themes.diklinko.citeShort"
+msgstr "Cite"
+
+msgid "plugins.themes.diklinko.shareShort"
+msgstr "Share"
+
+msgid "plugins.themes.diklinko.metrics"
+msgstr "Article Metrics"
+
+msgid "plugins.themes.diklinko.views"
+msgstr "Views"
+
+msgid "plugins.themes.diklinko.downloads"
+msgstr "Downloads"
+
+msgid "plugins.themes.diklinko.citationsCrossref"
+msgstr "Citations (Crossref)"
+
+msgid "plugins.themes.diklinko.last12"
+msgstr "Last 12 months"
+
+msgid "plugins.themes.diklinko.theAuthors"
+msgstr "the authors"
+
+msgid "plugins.themes.diklinko.licenseSentenceOA"
+msgstr "This article is an open access article distributed under the terms and conditions of the {$license} license."
+
+msgid "plugins.themes.diklinko.licenseSentence"
+msgstr "This article is distributed under the terms and conditions of the {$license} license."
+
+msgid "plugins.themes.diklinko.menu"
+msgstr "Menu"
+
+msgid "plugins.themes.diklinko.publisherMenu"
+msgstr "Publisher menu"
+
+msgid "plugins.themes.diklinko.browseJournals"
+msgstr "Browse journals"
+
+msgid "plugins.themes.diklinko.statJournals"
+msgstr "Journals"
+
+msgid "plugins.themes.diklinko.statArticles"
+msgstr "Articles"
+
+msgid "plugins.themes.diklinko.journals"
+msgstr "Journals"
+
+msgid "plugins.themes.diklinko.viewJournal"
+msgstr "View journal"
+
+msgid "plugins.themes.diklinko.currentIssue"
+msgstr "Current issue"
+
+msgid "plugins.themes.diklinko.latest"
+msgstr "Latest articles"
+
+msgid "plugins.themes.diklinko.aboutPublisher"
+msgstr "About the publisher"
+
+msgid "plugins.themes.diklinko.skip"
+msgstr "Skip to main content"
+
+msgid "plugins.themes.diklinko.journalMenu"
+msgstr "Journal menu"
+
+msgid "plugins.themes.diklinko.option.header"
+msgstr "Header layout"
+
+msgid "plugins.themes.diklinko.option.header.description"
+msgstr "Compact: publisher bar (with search and account) plus a slim journal bar; the default OJS journal header is hidden. Classic: keeps the default OJS journal header under the publisher bar."
+
+msgid "plugins.themes.diklinko.option.header.compact"
+msgstr "Compact (publisher bar + journal bar)"
+
+msgid "plugins.themes.diklinko.option.header.classic"
+msgstr "Classic (default OJS journal header)"
+
+msgid "plugins.themes.diklinko.openFull"
+msgstr "Open full size image"
+
+msgid "plugins.themes.diklinko.prev"
+msgstr "Previous"
+
+msgid "plugins.themes.diklinko.next"
+msgstr "Next"
+
+msgid "plugins.themes.diklinko.fd.name"
+msgstr "Name"
+
+msgid "plugins.themes.diklinko.fd.creator"
+msgstr "Creator"
+
+msgid "plugins.themes.diklinko.fd.publisher"
+msgstr "Publisher"
+
+msgid "plugins.themes.diklinko.fd.source"
+msgstr "Source"
+
+msgid "plugins.themes.diklinko.fd.subject"
+msgstr "Subject"
+
+msgid "plugins.themes.diklinko.fd.contributor"
+msgstr "Contributor"
+
+msgid "plugins.themes.diklinko.fd.date"
+msgstr "Date"
+
+msgid "plugins.themes.diklinko.fd.language"
+msgstr "Language"
+
+msgid "plugins.themes.diklinko.badge.national"
+msgstr "National Journal (ISSN)"
+
+msgid "plugins.themes.diklinko.badge.nonissn"
+msgstr "National Journal (Non-ISSN)"
+
+msgid "plugins.themes.diklinko.affiliation"
+msgstr "Affiliation"
+
+msgid "plugins.themes.diklinko.country"
+msgstr "Country"
+
+msgid "plugins.themes.diklinko.highlyAccessed"
+msgstr "Highly Accessed Articles"
+
+msgid "plugins.themes.diklinko.recentArticles"
+msgstr "Most Recent Articles"
+
+msgid "plugins.themes.diklinko.submitTo"
+msgstr "Submit to {$journal}"
+
+msgid "plugins.themes.diklinko.statImpact"
+msgstr "Impact Factor"
+
+msgid "plugins.themes.diklinko.statCitescore"
+msgstr "CiteScore"
+
+msgid "plugins.themes.diklinko.statDecision"
+msgstr "Submission to First Decision"
+
+msgid "plugins.themes.diklinko.statPublication"
+msgstr "Acceptance to Publication"
+
+msgid "plugins.themes.diklinko.poweredBy"
+msgstr "Platform & workflow by OJS / PKP"
+
+msgid "plugins.themes.diklinko.fh.journal"
+msgstr "Journal"
+
+msgid "plugins.themes.diklinko.fh.authors"
+msgstr "Authors"
+
+msgid "plugins.themes.diklinko.fh.info"
+msgstr "Information"
+
+msgid "plugins.themes.diklinko.fn.current"
+msgstr "Current issue"
+
+msgid "plugins.themes.diklinko.fn.archives"
+msgstr "Archives"
+
+msgid "plugins.themes.diklinko.fn.announcements"
+msgstr "Announcements"
+
+msgid "plugins.themes.diklinko.fn.about"
+msgstr "About the journal"
+
+msgid "plugins.themes.diklinko.fn.submit"
+msgstr "Submit a manuscript"
+
+msgid "plugins.themes.diklinko.fn.guidelines"
+msgstr "Author guidelines"
+
+msgid "plugins.themes.diklinko.fn.privacy"
+msgstr "Privacy statement"
+
+msgid "plugins.themes.diklinko.fn.editorial"
+msgstr "Editorial team"
+
+msgid "plugins.themes.diklinko.fn.contact"
+msgstr "Contact"
+
+msgid "plugins.themes.diklinko.option.fAbout"
+msgstr "Footer: short text"
+
+msgid "plugins.themes.diklinko.option.fAbout.description"
+msgstr "Shown under the name in the footer. Leave empty to hide."
+
+msgid "plugins.themes.diklinko.option.fColumns"
+msgstr "Footer: link columns"
+
+msgid "plugins.themes.diklinko.option.fColumns.description"
+msgstr "One column per line starting with #. Links as Label | URL, one per line. Example: first line # Services, next line Author Services | https://example.org/services. Leave empty for the automatic columns."
+
+msgid "plugins.themes.diklinko.option.fSocial"
+msgstr "Footer: social links"
+
+msgid "plugins.themes.diklinko.option.fSocial.description"
+msgstr "One per line as network | URL. Networks: facebook, instagram, x, youtube, linkedin, tiktok, whatsapp, telegram, email, website."
+
+msgid "plugins.themes.diklinko.option.fLinks"
+msgstr "Footer: bottom links"
+
+msgid "plugins.themes.diklinko.option.fLinks.description"
+msgstr "One per line as Label | URL (privacy, terms, and so on)."
+
+msgid "plugins.themes.diklinko.option.fCopyright"
+msgstr "Footer: copyright text"
+
+msgid "plugins.themes.diklinko.option.fCopyright.description"
+msgstr "Use {year} for the current year. Empty = automatic."
+
+msgid "plugins.themes.diklinko.option.highCount"
+msgstr "Highly Accessed Articles: how many"
+
+msgid "plugins.themes.diklinko.option.highCount.description"
+msgstr "Number of articles (0 hides the section, maximum 24). Ranked by abstract views from all journals; refreshed hourly."
+
+msgid "plugins.themes.diklinko.option.recentCount"
+msgstr "Most Recent Articles: how many"
+
+msgid "plugins.themes.diklinko.option.recentCount.description"
+msgstr "Number of articles (0 hides the section, maximum 24)."
+
+msgid "plugins.themes.diklinko.option.indexing"
+msgstr "Accreditation and indexing"
+
+msgid "plugins.themes.diklinko.option.indexing.description"
+msgstr "Choose all that apply. Shown as badges on the journal card of the publisher home page and in the journal hero."
+
+msgid "plugins.themes.diklinko.option.statImpact"
+msgstr "Hero: Impact Factor"
+
+msgid "plugins.themes.diklinko.option.statCitescore"
+msgstr "Hero: CiteScore"
+
+msgid "plugins.themes.diklinko.option.statDecision"
+msgstr "Hero: Submission to First Decision"
+
+msgid "plugins.themes.diklinko.option.statPublication"
+msgstr "Hero: Acceptance to Publication"
+
+msgid "plugins.themes.diklinko.option.stat.description"
+msgstr "Free text, for example 38 days. Empty = not shown."
+
+msgid "plugins.themes.diklinko.volume"
+msgstr "Volume"
+
+msgid "plugins.themes.diklinko.volumes"
+msgstr "Volumes"
+
+msgid "plugins.themes.diklinko.issues"
+msgstr "Issues"
+
+msgid "plugins.themes.diklinko.issue"
+msgstr "Issue"
+
+msgid "plugins.themes.diklinko.showing"
+msgstr "Showing {$start}-{$end} of {$total} issues"
+
+msgid "plugins.themes.diklinko.pagination"
+msgstr "Pagination"
+
+msgid "plugins.themes.diklinko.issueDetails"
+msgstr "Issue details"
+
+msgid "plugins.themes.diklinko.articlesCount"
+msgstr "Articles"
+
+msgid "plugins.themes.diklinko.allIssues"
+msgstr "All issues"
+
+msgid "plugins.themes.diklinko.sections"
+msgstr "Sections"
+
+msgid "plugins.themes.diklinko.viewIssue"
+msgstr "View full issue"
+
+msgid "plugins.themes.diklinko.news"
+msgstr "News and announcements"
+
+msgid "plugins.themes.diklinko.allNews"
+msgstr "All announcements"
+
+msgid "plugins.themes.diklinko.aboutJournal"
+msgstr "About the journal"
+
+msgid "plugins.themes.diklinko.noArticles"
+msgstr "No articles have been published in this issue yet."
+
+
+
+msgid "plugins.themes.diklinko.h.tabLatest"
+msgstr "Latest"
+
+msgid "plugins.themes.diklinko.h.tabViewed"
+msgstr "Most viewed"
+
+msgid "plugins.themes.diklinko.h.aims"
+msgstr "Aims and scope"
+
+msgid "plugins.themes.diklinko.h.glance"
+msgstr "Journal at a glance"
+
+msgid "plugins.themes.diklinko.h.publisher"
+msgstr "Publisher"
+
+msgid "plugins.themes.diklinko.h.access"
+msgstr "Access"
+
+msgid "plugins.themes.diklinko.h.howTitle"
+msgstr "From manuscript to publication"
+
+msgid "plugins.themes.diklinko.h.s1t"
+msgstr "Submit"
+
+msgid "plugins.themes.diklinko.h.s1d"
+msgstr "Upload your manuscript and supporting files through the online submission form."
+
+msgid "plugins.themes.diklinko.h.s2t"
+msgstr "Peer review"
+
+msgid "plugins.themes.diklinko.h.s2d"
+msgstr "Editors and reviewers evaluate your work and send you their feedback."
+
+msgid "plugins.themes.diklinko.h.s3t"
+msgstr "Publish"
+
+msgid "plugins.themes.diklinko.h.s3d"
+msgstr "Accepted articles are published online in the next issue."
+
+msgid "plugins.themes.diklinko.h.ctaTitle"
+msgstr "Ready to submit your research?"
+
+msgid "plugins.themes.diklinko.h.ctaText"
+msgstr "Read the author guidelines, then send your manuscript to {$journal}."
+
+msgid "plugins.themes.diklinko.h.guidelines"
+msgstr "Author guidelines"
+
+msgid "plugins.themes.diklinko.option.pfont"
+msgstr "Parent theme font (Noto Sans)"
+
+msgid "plugins.themes.diklinko.option.pfont.description"
+msgstr "Removing it stops the download of about 490 KiB of font files; all text then uses the theme's Inter font."
+
+msgid "plugins.themes.diklinko.option.pfont.keep"
+msgstr "Keep Noto Sans"
+
+msgid "plugins.themes.diklinko.option.pfont.remove"
+msgstr "Remove Noto Sans"
+
+msgid "plugins.themes.diklinko.overview"
+msgstr "Article Overview"
+ 
+msgid "plugins.themes.diklinko.journalInfo"
+msgstr "Journal Information"
+ 
+msgid "plugins.themes.diklinko.shareBox"
+msgstr "Share this article"
+ 
+msgid "plugins.themes.diklinko.copyLink"
+msgstr "Copy link"
+ 
+msgid "plugins.themes.diklinko.contactEditor"
+msgstr "Contact the editors"
+ 
+msgid "plugins.themes.diklinko.altmetrics"
+msgstr "Altmetric and PlumX"
+
+msgid "plugins.themes.diklinko.h.eic"
+msgstr "Editor in Chief"
+
+msgid "plugins.themes.diklinko.h.boardLink"
+msgstr "Editorial board"
+
+msgid "plugins.themes.diklinko.h.partners"
+msgstr "Partners"
+
+msgid "plugins.themes.diklinko.h.partnersMore"
+msgstr "Learn more"
+
+msgid "plugins.themes.diklinko.option.aboutText"
+msgstr "Home: About the journal text"
+
+msgid "plugins.themes.diklinko.option.aboutText.description"
+msgstr "Basic HTML is allowed (<p>, <a>, <strong>). Leave empty to use the Journal Summary from the journal settings."
+
+msgid "plugins.themes.diklinko.option.eicGroup"
+msgstr "Home: Editor-in-Chief role name"
+
+msgid "plugins.themes.diklinko.option.eicGroup.description"
+msgstr "Must match the role name in Settings > Users & Roles exactly. The first user with this role is shown."
+
+msgid "plugins.themes.diklinko.option.partnersUrl"
+msgstr "Partners: page URL"
+
+msgid "plugins.themes.diklinko.option.partnersUrl.description"
+msgstr "Target of the Learn more link, for example a custom page from the navigation menu. Empty = link hidden."
+
+msgid "plugins.themes.diklinko.option.partnerLogo"
+msgstr "Partners: logo {$n}"
+
+msgid "plugins.themes.diklinko.option.partnerLogo.description"
+msgstr "Shown only when uploaded. Up to 4 logos."
+
+msgid "plugins.themes.diklinko.option.partnerName"
+msgstr "Partners: name {$n}"
+
+msgid "plugins.themes.diklinko.option.partnerName.description"
+msgstr "Used as the alternative text of the logo."
+
+msgid "plugins.themes.diklinko.option.eicGroup"
+msgstr "Home: Editor-in-Chief role abbreviation"
+
+msgid "plugins.themes.diklinko.option.eicGroup.description"
+msgstr "Must match the Abbreviation of the role in Settings > Users & Roles (for example EIC). The first active user with this role is shown."
+
+msgid "plugins.themes.diklinko.option.partnersHtml"
+msgstr "Home: Partners (HTML)"
+
+msgid "plugins.themes.diklinko.option.partnersHtml.description"
+msgstr "HTML for the Partners card: logos (<img>), text and links. Leave empty to hide the card."
+
+msgid "plugins.themes.diklinko.h.latestIssues"
+msgstr "Latest issues"
+
+msgid "plugins.themes.diklinko.auth.loginLead"
+msgstr "Sign in to submit manuscripts, track their progress, or review."
+
+msgid "plugins.themes.diklinko.auth.registerLead"
+msgstr "Create an account to submit and track your manuscripts."
+
+msgid "plugins.themes.diklinko.option.listCount"
+msgstr "Latest Articles: items per list column"
+
+msgid "plugins.themes.diklinko.option.listCount.description"
+msgstr "Number of articles in each of the two list columns (0-10). Total shown = 1 featured + 2 x this value. 0 shows only the featured article."

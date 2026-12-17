@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE version SYSTEM "../../../lib/pkp/dtd/pluginVersion.dtd">
+
+<!--
+  * version.xml
+  * Diklinko Journal Theme 1.6.0
+  * Distributed under the GNU GPL v3.
+  -->
+
+<version>
+    <!-- Must match the theme folder name -->
+    <application>diklinkoTheme</application>
+    <type>plugins.themes</type>
+    <!-- 1.6.0.0 = theme version 1.6.0 -->
+    <release>1.6.0.0</release>
+    <date>2026-12-09</date>
+    <lazy-load>1</lazy-load>
+    <class>DiklinkoThemePlugin</class>
+</version>

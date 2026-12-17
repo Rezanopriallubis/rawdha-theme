@@ -1,0 +1,439 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Diklinko Journal Theme 1.6.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.themes.diklinko.name"
+msgstr "Diklinko Journal Theme"
+
+msgid "plugins.themes.diklinko.description"
+msgstr "Tema anak dari Default Theme: halaman artikel 3 kolom modern, menu induk tanpa tautan, SEO on-page, dan optimasi kecepatan."
+
+msgid "plugins.themes.diklinko.option.editors"
+msgstr "Academic Editors di halaman artikel"
+
+msgid "plugins.themes.diklinko.option.editors.description"
+msgstr "Editor diambil dari penugasan tahap workflow naskah."
+
+msgid "plugins.themes.diklinko.option.editors.both"
+msgstr "Section Editor dan Journal Editor"
+
+msgid "plugins.themes.diklinko.option.editors.section"
+msgstr "Hanya Section Editor"
+
+msgid "plugins.themes.diklinko.option.editors.hide"
+msgstr "Sembunyikan panel"
+
+msgid "plugins.themes.diklinko.option.fa"
+msgstr "Font Awesome"
+
+msgid "plugins.themes.diklinko.option.fa.description"
+msgstr "Menghapusnya mempercepat pemuatan, tetapi ikon bawaan tema induk (pencarian, urutan, dll.) akan hilang."
+
+msgid "plugins.themes.diklinko.option.fa.keep"
+msgstr "Pertahankan Font Awesome"
+
+msgid "plugins.themes.diklinko.option.fa.remove"
+msgstr "Hapus Font Awesome"
+
+msgid "plugins.themes.diklinko.option.ga"
+msgstr "ID Pengukuran Google Analytics 4"
+
+msgid "plugins.themes.diklinko.option.ga.description"
+msgstr "Format G-XXXXXXXXXX. Dimuat setelah interaksi pertama. Nonaktifkan plugin Google Analytics agar tidak terhitung ganda."
+
+msgid "plugins.themes.diklinko.toc"
+msgstr "Daftar Isi"
+
+msgid "plugins.themes.diklinko.details"
+msgstr "Detail artikel"
+
+msgid "plugins.themes.diklinko.breadcrumb"
+msgstr "Jejak navigasi"
+
+msgid "plugins.themes.diklinko.home"
+msgstr "Beranda"
+
+msgid "plugins.themes.diklinko.archives"
+msgstr "Arsip"
+
+msgid "plugins.themes.diklinko.abstract"
+msgstr "Abstrak"
+
+msgid "plugins.themes.diklinko.keywords"
+msgstr "Kata Kunci"
+
+msgid "plugins.themes.diklinko.fulltext"
+msgstr "Teks Lengkap"
+
+msgid "plugins.themes.diklinko.references"
+msgstr "Referensi"
+
+msgid "plugins.themes.diklinko.cite"
+msgstr "Cara Mengutip"
+
+msgid "plugins.themes.diklinko.license"
+msgstr "Lisensi"
+
+msgid "plugins.themes.diklinko.share"
+msgstr "Bagikan"
+
+msgid "plugins.themes.diklinko.copied"
+msgstr "Tautan disalin"
+
+msgid "plugins.themes.diklinko.openAccess"
+msgstr "Akses Terbuka"
+
+msgid "plugins.themes.diklinko.pages"
+msgstr "Halaman"
+
+msgid "plugins.themes.diklinko.showMore"
+msgstr "Tampilkan lebih banyak"
+
+msgid "plugins.themes.diklinko.showLess"
+msgstr "Tampilkan lebih sedikit"
+
+msgid "plugins.themes.diklinko.corresponding"
+msgstr "Penulis korespondensi"
+
+msgid "plugins.themes.diklinko.email"
+msgstr "Email"
+
+msgid "plugins.themes.diklinko.close"
+msgstr "Tutup"
+
+msgid "plugins.themes.diklinko.editors"
+msgstr "Academic Editors"
+
+msgid "plugins.themes.diklinko.history"
+msgstr "Riwayat Publikasi"
+
+msgid "plugins.themes.diklinko.received"
+msgstr "Diterima"
+
+msgid "plugins.themes.diklinko.revised"
+msgstr "Direvisi"
+
+msgid "plugins.themes.diklinko.accepted"
+msgstr "Disetujui"
+
+msgid "plugins.themes.diklinko.published"
+msgstr "Terbit"
+
+msgid "plugins.themes.diklinko.figures"
+msgstr "Gambar Artikel"
+
+msgid "plugins.themes.diklinko.figure"
+msgstr "Gambar"
+
+msgid "plugins.themes.diklinko.related"
+msgstr "Artikel Terkait"
+
+msgid "plugins.themes.diklinko.website"
+msgstr "Website"
+
+msgid "plugins.themes.diklinko.copy"
+msgstr "Salin"
+
+msgid "plugins.themes.diklinko.copiedCite"
+msgstr "Tersalin"
+
+msgid "plugins.themes.diklinko.citeStyle"
+msgstr "Gaya sitasi"
+
+msgid "plugins.themes.diklinko.citeDefault"
+msgstr "Format bawaan"
+
+msgid "plugins.themes.diklinko.citeShort"
+msgstr "Cite"
+
+msgid "plugins.themes.diklinko.shareShort"
+msgstr "Share"
+
+msgid "plugins.themes.diklinko.metrics"
+msgstr "Metrik Artikel"
+
+msgid "plugins.themes.diklinko.views"
+msgstr "Dilihat"
+
+msgid "plugins.themes.diklinko.downloads"
+msgstr "Unduhan"
+
+msgid "plugins.themes.diklinko.citationsCrossref"
+msgstr "Sitasi (Crossref)"
+
+msgid "plugins.themes.diklinko.last12"
+msgstr "12 bulan terakhir"
+
+msgid "plugins.themes.diklinko.theAuthors"
+msgstr "Penulis"
+
+msgid "plugins.themes.diklinko.licenseSentenceOA"
+msgstr "Artikel ini adalah artikel akses terbuka yang didistribusikan di bawah syarat dan ketentuan lisensi {$license}."
+
+msgid "plugins.themes.diklinko.licenseSentence"
+msgstr "Artikel ini didistribusikan di bawah syarat dan ketentuan lisensi {$license}."
+
+msgid "plugins.themes.diklinko.menu"
+msgstr "Menu"
+
+msgid "plugins.themes.diklinko.publisherMenu"
+msgstr "Menu penerbit"
+
+msgid "plugins.themes.diklinko.browseJournals"
+msgstr "Jelajahi jurnal"
+
+msgid "plugins.themes.diklinko.statJournals"
+msgstr "Jurnal"
+
+msgid "plugins.themes.diklinko.statArticles"
+msgstr "Artikel"
+
+msgid "plugins.themes.diklinko.journals"
+msgstr "Jurnal"
+
+msgid "plugins.themes.diklinko.viewJournal"
+msgstr "Lihat jurnal"
+
+msgid "plugins.themes.diklinko.currentIssue"
+msgstr "Terbitan terkini"
+
+msgid "plugins.themes.diklinko.latest"
+msgstr "Artikel terbaru"
+
+msgid "plugins.themes.diklinko.aboutPublisher"
+msgstr "Tentang penerbit"
+
+msgid "plugins.themes.diklinko.skip"
+msgstr "Lewati ke konten utama"
+
+msgid "plugins.themes.diklinko.journalMenu"
+msgstr "Menu jurnal"
+
+msgid "plugins.themes.diklinko.option.header"
+msgstr "Tata letak header"
+
+msgid "plugins.themes.diklinko.option.header.description"
+msgstr "Ringkas: bilah penerbit (dengan pencarian dan akun) ditambah bilah jurnal tipis; header jurnal bawaan OJS disembunyikan. Klasik: mempertahankan header jurnal bawaan OJS di bawah bilah penerbit."
+
+msgid "plugins.themes.diklinko.option.header.compact"
+msgstr "Ringkas (bilah penerbit + bilah jurnal)"
+
+msgid "plugins.themes.diklinko.option.header.classic"
+msgstr "Klasik (header jurnal bawaan OJS)"
+
+msgid "plugins.themes.diklinko.openFull"
+msgstr "Buka gambar ukuran penuh"
+
+msgid "plugins.themes.diklinko.prev"
+msgstr "Sebelumnya"
+
+msgid "plugins.themes.diklinko.next"
+msgstr "Berikutnya"
+
+msgid "plugins.themes.diklinko.fd.name"
+msgstr "Nama"
+
+msgid "plugins.themes.diklinko.fd.creator"
+msgstr "Pembuat"
+
+msgid "plugins.themes.diklinko.fd.publisher"
+msgstr "Penerbit"
+
+msgid "plugins.themes.diklinko.fd.source"
+msgstr "Sumber"
+
+msgid "plugins.themes.diklinko.fd.subject"
+msgstr "Subjek"
+
+msgid "plugins.themes.diklinko.fd.contributor"
+msgstr "Kontributor"
+
+msgid "plugins.themes.diklinko.fd.date"
+msgstr "Tanggal"
+
+msgid "plugins.themes.diklinko.fd.language"
+msgstr "Bahasa"
+
+msgid "plugins.themes.diklinko.badge.national"
+msgstr "Jurnal Nasional (ISSN)"
+
+msgid "plugins.themes.diklinko.badge.nonissn"
+msgstr "Jurnal Nasional (Non-ISSN)"
+
+msgid "plugins.themes.diklinko.affiliation"
+msgstr "Afiliasi"
+
+msgid "plugins.themes.diklinko.country"
+msgstr "Negara"
+
+msgid "plugins.themes.diklinko.highlyAccessed"
+msgstr "Artikel Paling Banyak Diakses"
+
+msgid "plugins.themes.diklinko.recentArticles"
+msgstr "Artikel Terbaru"
+
+msgid "plugins.themes.diklinko.submitTo"
+msgstr "Kirim naskah ke {$journal}"
+
+msgid "plugins.themes.diklinko.statImpact"
+msgstr "Impact Factor"
+
+msgid "plugins.themes.diklinko.statCitescore"
+msgstr "CiteScore"
+
+msgid "plugins.themes.diklinko.statDecision"
+msgstr "Pengiriman hingga Keputusan Pertama"
+
+msgid "plugins.themes.diklinko.statPublication"
+msgstr "Diterima hingga Terbit"
+
+msgid "plugins.themes.diklinko.poweredBy"
+msgstr "Platform & alur kerja oleh OJS / PKP"
+
+msgid "plugins.themes.diklinko.fh.journal"
+msgstr "Jurnal"
+
+msgid "plugins.themes.diklinko.fh.authors"
+msgstr "Penulis"
+
+msgid "plugins.themes.diklinko.fh.info"
+msgstr "Informasi"
+
+msgid "plugins.themes.diklinko.fn.current"
+msgstr "Terbitan terkini"
+
+msgid "plugins.themes.diklinko.fn.archives"
+msgstr "Arsip"
+
+msgid "plugins.themes.diklinko.fn.announcements"
+msgstr "Pengumuman"
+
+msgid "plugins.themes.diklinko.fn.about"
+msgstr "Tentang jurnal"
+
+msgid "plugins.themes.diklinko.fn.submit"
+msgstr "Kirim naskah"
+
+msgid "plugins.themes.diklinko.fn.guidelines"
+msgstr "Panduan penulis"
+
+msgid "plugins.themes.diklinko.fn.privacy"
+msgstr "Pernyataan privasi"
+
+msgid "plugins.themes.diklinko.fn.editorial"
+msgstr "Dewan redaksi"
+
+msgid "plugins.themes.diklinko.fn.contact"
+msgstr "Kontak"
+
+msgid "plugins.themes.diklinko.option.fAbout"
+msgstr "Footer: teks singkat"
+
+msgid "plugins.themes.diklinko.option.fAbout.description"
+msgstr "Tampil di bawah nama pada footer. Kosongkan untuk menyembunyikan."
+
+msgid "plugins.themes.diklinko.option.fColumns"
+msgstr "Footer: kolom tautan"
+
+msgid "plugins.themes.diklinko.option.fColumns.description"
+msgstr "Satu kolom per baris yang diawali #. Tautan ditulis Label | URL, satu per baris. Contoh: baris pertama # Layanan, baris berikutnya Layanan Penulis | https://contoh.id/layanan. Kosongkan untuk kolom otomatis."
+
+msgid "plugins.themes.diklinko.option.fSocial"
+msgstr "Footer: tautan sosial"
+
+msgid "plugins.themes.diklinko.option.fSocial.description"
+msgstr "Satu per baris dengan format jaringan | URL. Jaringan: facebook, instagram, x, youtube, linkedin, tiktok, whatsapp, telegram, email, website."
+
+msgid "plugins.themes.diklinko.option.fLinks"
+msgstr "Footer: tautan bawah"
+
+msgid "plugins.themes.diklinko.option.fLinks.description"
+msgstr "Satu per baris dengan format Label | URL (privasi, syarat, dan sebagainya)."
+
+msgid "plugins.themes.diklinko.option.fCopyright"
+msgstr "Footer: teks hak cipta"
+
+msgid "plugins.themes.diklinko.option.fCopyright.description"
+msgstr "Gunakan {year} untuk tahun berjalan. Kosong = otomatis."
+
+msgid "plugins.themes.diklinko.option.highCount"
+msgstr "Artikel Paling Banyak Diakses: jumlah"
+
+msgid "plugins.themes.diklinko.option.highCount.description"
+msgstr "Jumlah artikel (0 menyembunyikan bagian ini, maksimal 24). Diurutkan menurut jumlah dilihat dari semua jurnal; diperbarui tiap jam."
+
+msgid "plugins.themes.diklinko.option.recentCount"
+msgstr "Artikel Terbaru: jumlah"
+
+msgid "plugins.themes.diklinko.option.recentCount.description"
+msgstr "Jumlah artikel (0 menyembunyikan bagian ini, maksimal 24)."
+
+msgid "plugins.themes.diklinko.option.indexing"
+msgstr "Akreditasi dan pengindeks"
+
+msgid "plugins.themes.diklinko.option.indexing.description"
+msgstr "Pilih semua yang berlaku. Tampil sebagai lencana pada kartu jurnal di beranda penerbit dan pada hero jurnal."
+
+msgid "plugins.themes.diklinko.option.statImpact"
+msgstr "Hero: Impact Factor"
+
+msgid "plugins.themes.diklinko.option.statCitescore"
+msgstr "Hero: CiteScore"
+
+msgid "plugins.themes.diklinko.option.statDecision"
+msgstr "Hero: Pengiriman hingga Keputusan Pertama"
+
+msgid "plugins.themes.diklinko.option.statPublication"
+msgstr "Hero: Diterima hingga Terbit"
+
+msgid "plugins.themes.diklinko.option.stat.description"
+msgstr "Teks bebas, misalnya 38 hari. Kosong = tidak ditampilkan."
+
+msgid "plugins.themes.diklinko.volume"
+msgstr "Volume"
+
+msgid "plugins.themes.diklinko.volumes"
+msgstr "Volume"
+
+msgid "plugins.themes.diklinko.issues"
+msgstr "Terbitan"
+
+msgid "plugins.themes.diklinko.issue"
+msgstr "Terbitan"
+
+msgid "plugins.themes.diklinko.showing"
+msgstr "Menampilkan {$start}-{$end} dari {$total} terbitan"
+
+msgid "plugins.themes.diklinko.pagination"
+msgstr "Halaman"
+
+msgid "plugins.themes.diklinko.issueDetails"
+msgstr "Detail terbitan"
+
+msgid "plugins.themes.diklinko.articlesCount"
+msgstr "Artikel"
+
+msgid "plugins.themes.diklinko.allIssues"
+msgstr "Semua terbitan"
+
+msgid "plugins.themes.diklinko.sections"
+msgstr "Bagian"
+
+msgid "plugins.themes.diklinko.viewIssue"
+msgstr "Lihat terbitan lengkap"
+
+msgid "plugins.themes.diklinko.news"
+msgstr "Berita dan pengumuman"
+
+msgid "plugins.themes.diklinko.allNews"
+msgstr "Semua pengumuman"
+
+msgid "plugins.themes.diklinko.aboutJournal"
+msgstr "Tentang jurnal"
+
+msgid "plugins.themes.diklinko.noArticles"
+msgstr "Belum ada artikel yang diterbitkan pada terbitan ini."
+
